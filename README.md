@@ -1,12 +1,14 @@
-# Hi 👋,
+#
 
-### Psychologist & Data and Discourse Studies MA Student 🧠📊
+### Psychologist & Data and Discourse Studies MA Student
 
-Psychology graduate and Master's student in Data and Discourse Studies with a strong data-driven marketing perspective. I bridge the gap between behavioral science and data analytics to support strategic decision-making and optimize customer experience.
+Psychology graduate and Master's student in Data and Discourse Studies with a strong data-driven marketing perspective. 
+I bridge the gap between behavioral science and data analytics to support strategic decision-making and optimize customer experience.
 
 🎓 Currently pursuing my Master's in **Data and Discourse Studies** at TU Darmstadt.
-💻 Learning **Machine Learning** supported text analysis to evaluate messaging effectiveness.
+
 📧 Reach me at: **dlnyklc@gmail.com**
+
 📍 Based in **Darmstadt, Germany**
 
 ---
